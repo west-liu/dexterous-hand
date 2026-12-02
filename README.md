@@ -37,6 +37,7 @@
 - [舵机与指节装配 Servo & Finger Assembly](docs/03-servo-assembly.md)
 - [App 需求与固件协议规格 App Spec & Firmware Protocol](docs/04-app-spec.md)
 - [第一期提示词记录 Session 1 Prompt](docs/05-session1-prompt.md)
+- [报名表单文案 Registration Pitch](docs/registration-pitch.md)
 
 ## 关键标定 Calibration
 
